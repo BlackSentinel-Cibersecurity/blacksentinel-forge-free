@@ -185,7 +185,7 @@ See `.env.example` for all required configuration.
 
 - Bugs and questions: [open an issue](https://github.com/BlackSentinel-Cibersecurity/blacksentinel-forge-free/issues) in this repository.
 - Security reports: follow [security.txt](https://blacksentinel.tech/.well-known/security.txt). Please do not open a public issue for a vulnerability.
-- Everything else: BlackSentinel-tech@protonmail.com
+- Everything else: founders@blacksentinel.tech
 
 ## License
 
